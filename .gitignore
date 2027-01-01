@@ -1,0 +1,15 @@
+# Ignore environment variables (SECRETS!)
+.env
+.env.local
+.env.production
+
+# Ignore node_modules folder (Large download folder, not needed in git)
+node_modules/
+
+# Ignore OS system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE settings (optional, but clean)
+.vscode/
+.idea/
