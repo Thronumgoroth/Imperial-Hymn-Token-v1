@@ -7,7 +7,7 @@ async function testPayment() {
   
   const result = await settlePayment({
     paymentMethod: "imp_ethereum",
-    userWallet: "0x3e49b69222e74b4031c4f683c0b501a59bd798c9"
+    userWallet: "WalletAddress"
     resourceUrl: "https://thirdweb.com/team/impure-productions/Imperial-Hymn-Token-8dee18",
   });
 
